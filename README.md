@@ -88,6 +88,7 @@ I'm Mykyta Mahomadov, a Trainee Full-Stack Developer. Experienced in Front-end a
   <summary>My Reposetories/Projects</summary>
   <ul>
     <li><a href='https://github.com/IamMykytko/Portfolio' target='_blank'>My portfolio-project</a></li>
+    <li><a href='https://github.com/users/IamMykytko/projects/23' target='_blank'>IamMykytko's Roadmap</a></li>
     <li>Ukrainizators/Українізатори</li>
     <ul>
       <li><a href='https://github.com/IamMykytko/Ukrainizator-Call-of-Cthulhu' target='_blank'>Ukrainizator for the game named "Call of Cthulhu"</a></li>
