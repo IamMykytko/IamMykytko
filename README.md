@@ -88,9 +88,16 @@ I'm Mykyta Mahomadov, a Trainee Full-Stack Developer. Experienced in Front-end a
   <summary>My Reposetories/Projects</summary>
   <ul>
     <li><a href='https://github.com/IamMykytko/Portfolio' target='_blank'>My portfolio-project</a></li>
-    <li><a href='https://github.com/IamMykytko/Call-of-Cthulhu-ukrainizator' target='_blank'>Ukrainizator for the game named "Call of Cthulhu"</a></li>
-    <li><a href='https://github.com/IamMykytko/pet-proj-calculator' target='_blank'>Pet-project №1 - "Calucaltor"</a></li>
-    <li><a href='https://github.com/IamMykytko/pet-proj-task-manager' target='_blank'>Pet-project №2 - "Task Manager" (via Bootstrap)</a></li>
+    <li>Ukrainizators/Українізатори</li>
+    <ul>
+      <li><a href='https://github.com/IamMykytko/Ukrainizator-Call-of-Cthulhu' target='_blank'>Ukrainizator for the game named "Call of Cthulhu"</a></li>
+      <li><a href='https://github.com/IamMykytko/Ukrainizator-Broforce' target='_blank'>Ukrainizator for the game named "Broforce"</a></li>
+    </ul>
+    <li>Pet-Projects</li>
+    <ul>
+      <li><a href='https://github.com/IamMykytko/pet-proj-calculator' target='_blank'>Pet-project №1 - "Calucaltor"</a></li>
+      <li><a href='https://github.com/IamMykytko/pet-proj-task-manager' target='_blank'>Pet-project №2 - "Task Manager" (via Bootstrap)</a></li>
+    </ul>
   </ul>
 </details>
 <details>
@@ -120,6 +127,11 @@ I'm Mykyta Mahomadov, a Trainee Full-Stack Developer. Experienced in Front-end a
 <details>
   <summary>Other...</summary>
   <ul>
+    <li>Scripts</li>
+    <ul>
+      <li><a href='https://github.com/IamMykytko/fedora-startup-fixing-script' target='_blank'>Fedora Startup Fixing Script</a></li>
+      <li><a href='https://github.com/IamMykytko/waydroid-fedora-network-issue-fix' target='_blank'>Waydroid Network Issue on Fedora — Fixing Script</a></li>
+    </ul>
     <li><a href='https://github.com/IamMykytko/gmod-additional-content' target='_blank'>Garry's Mod additional texture and other content packs</a></li>
     <li><a href='https://github.com/IamMykytko/Blender-Source-Tools' target='_blank'>Blender add-on "Source tools"</a></li>
     <li><a href='https://github.com/IamMykytko/Crowbar-GMod' target='_blank'>Crowbar Tool for Garry's Mod</a></li>
