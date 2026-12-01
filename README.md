@@ -76,16 +76,16 @@ I'm Mykyta Mahomadov, a Trainee Full-Stack Developer. Experienced in Front-end a
 
 ---
 ### My stats
-<!-- ![IamMykytko's Stats](https://github-readme-stats.vercel.app/api?username=IamMykytko&theme=vue-dark&show_icons=true&hide_border=true&count_private=true) -->
+![IamMykytko's Stats](https://github-readme-stats.vercel.app/api?username=IamMykytko&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
 
 ![IamMykytko's Streak](https://github-readme-streak-stats.herokuapp.com/?user=IamMykytko&theme=vue-dark&hide_border=true)
 
-<!-- ![IamMykytko's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IamMykytko&theme=vue-dark&show_icons=true&hide_border=true&layout=compact) -->
+![IamMykytko's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IamMykytko&theme=vue-dark&show_icons=true&hide_border=true&layout=compact)
 
 ---
 ### Navigation
 <details>
-  <summary>My repos</summary>
+  <summary>My Reposetories/Projects</summary>
   <ul>
     <li><a href='https://github.com/IamMykytko/Portfolio' target='_blank'>My portfolio-project</a></li>
     <li><a href='https://github.com/IamMykytko/Call-of-Cthulhu-ukrainizator' target='_blank'>Ukrainizator for the game named "Call of Cthulhu"</a></li>
@@ -94,13 +94,13 @@ I'm Mykyta Mahomadov, a Trainee Full-Stack Developer. Experienced in Front-end a
   </ul>
 </details>
 <details>
-  <summary>Other projects in which I participate</summary>
+  <summary>Other Reposetories/Projects</summary>
   <ul>
     <li><a href='https://github.com/DiD0LEKSA/CoCUA-public-' target='_blank'>Ukrainizator for the game named "Call of Cthulhu" (other repo owned by my friend)</a></li>
   </ul>
 </details>
 <details>
-  <summary>My gists</summary>
+  <summary>Gists</summary>
   <ul>
     <li><a href='https://gist.github.com/IamMykytko/1f836ffc67898d2ff1ba5fe720347c8b' target='_blank'>Bash-scripts, something useful for Linux (linux-commands)</a></li>
     <li><a href='https://gist.github.com/IamMykytko/d51b9ee3658f5a6d1e07b8368b55238c' target='_blank'>Useful commands for Windows (PowerShall, CMD)</a></li>
