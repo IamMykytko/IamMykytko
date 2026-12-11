@@ -122,6 +122,22 @@ I'm Mykyta Mahomadov, a Trainee Full-Stack Developer. Experienced in Front-end a
     <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/Python%20Intermediate_certificate.jpg' alt='' /></li>
     <li><img src='https://github.com/IamMykytko/IamMykytko/blop/main/certificates/Python%20Intermediate_certificate.jpg' alt='' /></li>
     <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/TypeScript%20for%20Beginners%3A%20Code%20in%20the%20AI%20Era_certificate.jpg' alt='' /></li>
+    <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/ai-expert.png' alt='' /></li>
+    <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/ai-python.png' alt='' /></li>
+    <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/brain-tools.png' alt='' /></li>
+    <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/c%2B%2B.png' alt='' /></li>
+    <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/c.png' alt='' /></li>
+    <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/cybersecurity.png' alt='' /></li>
+    <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/html.jpg' alt='' /></li>
+    <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/ipso.png' alt='' /></li>
+    <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/js.jpg' alt='' /></li>
+    <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/python.png' alt='' /></li>
+    <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/sql.jpg' alt='' /></li>
+    <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/sql2.jpg' alt='' /></li>
+    <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/vlog.png' alt='' /></li>
+    <li><img src='' alt='' /></li>
+    <li><img src='' alt='' /></li>
+    <li><img src='' alt='' /></li>
     <li><img src='' alt='' /></li>
   </ul>
 </details>
