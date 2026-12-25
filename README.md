@@ -156,9 +156,6 @@ There's my own simple site to present myself (my web-portfolio): <a href='https:
 <details>
   <summary>Certificates</summary>
   <ul>
-    <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/Python%20Intermediate_certificate.jpg' alt='' /></li>
-    <li><img src='https://github.com/IamMykytko/IamMykytko/blop/main/certificates/Python%20Intermediate_certificate.jpg' alt='' /></li>
-    <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/TypeScript%20for%20Beginners%3A%20Code%20in%20the%20AI%20Era_certificate.jpg' alt='' /></li>
     <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/ai-expert.png' alt='' /></li>
     <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/ai-python.png' alt='' /></li>
     <li><img src='https://github.com/IamMykytko/IamMykytko/blob/main/certificates/brain-tools.png' alt='' /></li>
@@ -200,7 +197,7 @@ There's my own simple site to present myself (my web-portfolio): <a href='https:
 ### Support me! 💰
 If you liked my projects or I helped in some other way, don't forget to support open-source developers! 
 I will leave the details below:
-- PayPal: <a href='' target='_blank'></a>
+<!-- - PayPal: <a href='' target='_blank'></a> -->
 - PrivatBank / Privat24: <a href='https://www.privat24.ua/send/2yr37' target='_blank'>https://www.privat24.ua/send/2yr37</a>
 - monobank: <a href='https://send.monobank.ua/jar/pM3UP6iDN' target='_blank'>https://send.monobank.ua/jar/pM3UP6iDN </a>
 - Donatello: <a href='https://donatello.to/IamMykytko' target='_blank'>https://donatello.to/IamMykytko</a>
