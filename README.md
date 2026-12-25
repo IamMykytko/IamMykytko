@@ -1,3 +1,5 @@
+![My Banner](./media/banner.jpeg)
+
 ## Howdy, I'm Mykyta 👋
 
 I'm Mykyta Mahomadov, a Trainee Full-Stack Developer from Ukraine. Experienced in Front-end and Back-end technologies. I am also interested in software development for Linux systems, graphic design (photo and video editing) and cybersecurity (to ensure the security of my projects). I'm a Linux enthusiast and beginner open-source developer. I spend most of my time learning programming and generally growing in IT!
